@@ -1,0 +1,16 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+header{
+    display: flex;
+    position: fixed;
+}
+body{
+    width: 1350px;
+    height: 945px;
+}
+ul{
+    list-style: none;
+    margin-left: 40px;
+}
