@@ -1,0 +1,18 @@
+LEIA-ME.txt
+100%
+LIVRARIA PAGINA ABERTA
+
+Arquivos:
+- index.html: página inicial
+- livros.html: catálogo e formulário de busca
+- detalhes.html: exemplo de página de detalhes de um livro
+- style.css: estilos visuais
+- app.js: arquivo reservado para implementar JavaScript nas aulas
+
+Como abrir:
+1. Extraia o arquivo ZIP.
+2. Abra a pasta no VS Code.
+3. Abra index.html no navegador.
+
+Observação: os livros aparecem inicialmente como conteúdo estático. A pesquisa, o catálogo dinâmico e o botão de carrinho serão implementados em JavaScript durante os estudos.
+Exibindo detalhes.html…

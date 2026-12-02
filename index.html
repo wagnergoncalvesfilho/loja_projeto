@@ -1,24 +1,98 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livraria Página Aberta | Início</title>
     <link rel="stylesheet" href="./css/style.css">
-    <title>Pagina principal</title>
 </head>
-<body>
-    <header id="Cabecalho">
-        <div>
-            <img src="foto titulo" alt="titulo">
-            <div class="navegacao">
-                <ul>
-                    <li>ola</li>
-                </ul>
-            </div>
-        </div>
-        <div>
 
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="index.html"><span class="brand-mark">📖</span><span>Livraria<br>Página
+                    Aberta</span></a>
+            <nav class="nav-links">
+                <a class="active" href="index.html">Início</a>
+                <a href="livros.html">Livros</a>
+                <a class="catalog-link" href="livros.html">Ver catálogo</a>
+            </nav>
         </div>
     </header>
+
+    <main>
+        <section class="container hero">
+            <div class="hero-copy">
+                <span class="eyebrow">Encontre sua próxima leitura</span>
+                <h1>Histórias que aproximam você de novos mundos</h1>
+                <p>Explore nosso catálogo e descubra livros incríveis!</p>
+                <a class="btn" href="livros.html">Conheça nossos livros →</a>
+            </div>
+            <div class="hero-image" aria-label="Ilustração de livros" role="img">📚</div>
+        </section>
+
+        <section class="container section" id="sobre">
+            <h2 class="section-title">Por que escolher nossa livraria?</h2>
+            <div class="benefits">
+                <article class="benefit">
+                    <div class="benefit-icon">📚</div>
+                    <h3>Boas histórias</h3>
+                    <p>Livros para diferentes gostos.</p>
+                </article>
+                <article class="benefit">
+                    <div class="benefit-icon">🔎</div>
+                    <h3>Fácil de encontrar</h3>
+                    <p>Pesquise títulos no catálogo.</p>
+                </article>
+                <article class="benefit">
+                    <div class="benefit-icon">💡</div>
+                    <h3>Novas descobertas</h3>
+                    <p>Encontre sua próxima leitura.</p>
+                </article>
+                <article class="benefit">
+                    <div class="benefit-icon">❤️</div>
+                    <h3>Amor pela leitura</h3>
+                    <p>Um espaço para leitores.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="container section">
+            <h2 class="section-title">Livros em destaque</h2>
+            <div class="book-grid" id="book-list">
+                <article class="book-card">
+                    <div class="book-cover cover-purple">O Reino<br>Secreto</div>
+                    <div class="book-card-body">
+                        <h3>O Reino Secreto</h3>
+                        <p>Ana Oliveira</p><strong>R$ 49,90</strong><a class="btn btn-small" href="detalhes.html">Ver
+                            detalhes</a>
+                    </div>
+                </article>
+                <article class="book-card">
+                    <div class="book-cover cover-blue">Amigo de<br>Quatro Patas</div>
+                    <div class="book-card-body">
+                        <h3>Amigo de Quatro Patas</h3>
+                        <p>Carlos Mendes</p><strong>R$ 39,90</strong><a class="btn btn-small" href="detalhes.html">Ver
+                            detalhes</a>
+                    </div>
+                </article>
+                <article class="book-card">
+                    <div class="book-cover cover-navy">Viagem<br>Espacial</div>
+                    <div class="book-card-body">
+                        <h3>Viagem Espacial</h3>
+                        <p>Juliana Souza</p>
+                        <strong>R$ 44,90</strong>
+                        <a class="btn btn-small" href="detalhes.html">Verdetalhes</a>
+                    </div>
+                </article>
+            </div>
+            <p class="center"><a class="btn" href="livros.html">Ver todos os livros →</a></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">Livraria Página Aberta — Um mundo de histórias espera por você.</footer>
+    <script src="./script/app1.js"></script>
 </body>
+
 </html>
