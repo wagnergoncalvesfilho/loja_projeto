@@ -1,3 +1,7 @@
 class do article: book-card
 imagem fica em : book-cover cover-navy
 o titulo mais o resto fica em: book-card-body
+
+
+
+detalhes::::;
