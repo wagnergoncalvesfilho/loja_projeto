@@ -1,13 +1,70 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livraria Página Aberta | Carrinho</title>
     <link rel="stylesheet" href="./css/style.css">
     <link rel="shortcut icon" href="./Favi Incon/incoshoppinCart.24.png" type="image/x-icon">
-    <title>Carrinho de compras</title>
 </head>
+
 <body>
-    
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">📖</span>
+                <span>Livraria<br>Página Aberta</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">Início</a>
+                <a href="livros.html">Livros</a>
+                <a class="catalog-link" href="livros.html">Ver catálogo</a>
+                <a class="active" href="carrinho.html">Carrinho</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="page-heading">
+            <h1>Meu carrinho</h1>
+            <p>Confira os livros que você escolheu.</p>
+        </section>
+
+        <section class="detail-layout">
+            <div class="detail-info">
+                <h2>Seus produtos</h2>
+
+                <div id="itens-carrinho">
+                    <p id="carrinho-vazio">Seu carrinho está vazio.</p>
+                </div>
+
+                <a class="btn" href="livros.html">
+                    Continuar comprando
+                </a>
+            </div>
+
+            <div class="detail-info">
+                <h2>Resumo da compra</h2>
+
+                <ul class="detail-list">
+                    <li><strong>Subtotal:</strong> R$ 0,00</li>
+                    <li><strong>Total:</strong> R$ 0,00</li>
+                </ul>
+
+                <button class="btn" type="button" disabled>
+                    Finalizar compra
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        Livraria Página Aberta — Um mundo de histórias espera por você.
+    </footer>
+    <script src="./script/app1.js"></script>
 </body>
+
 </html>

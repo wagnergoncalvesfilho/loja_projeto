@@ -1,7 +1,6 @@
 "use strict"
-const carrinho = []
-const livros = []
-
+const carrinho = [];
+const livros = [];
 
 class Livro{
     constructor(id, img, gen, preco, titulo, estado, sinopse, anoLancamento, autor, disponibilidade){
@@ -25,7 +24,7 @@ class Livro{
             <h3>${this.titulo}</h3>
             <p>${this.autor}</p>
             <strong>${this.preco}</strong>
-            <a class="btn btn-small" href="detalhes.html">Verdetalhes</a>
+            <a class="btn btn-small" href="detalhes.html">Ver detalhes</a>
         </div>
         `;
         return card
@@ -46,7 +45,7 @@ class Livro{
                     <li><strong>Preço:</strong> ${this.preco} </li>
                     <li><strong>Disponibilidade:</strong> ${this.disponibilidade}</li>
                 </ul>
-                <button class="btn" type="button" id="btn-comprar">Adicionar ao carrinho</button>
+            <button class="btn" type="button" id="btn-comprar" onclick="adicionarCarrinho(${this.id})">Adicionar ao carrinho</button>
             </div>
         </section>
         `
@@ -54,23 +53,27 @@ class Livro{
 }
 
 window.addEventListener("load", function(e){
-    // aqui ficara os objetos
-    // livros.push() subir objetos.
+    const crimeCastigo = new Livro(1, "./imgs/crimeCastigo.png", 'romance', 'crime e castigo', 'novo', "num sabo", 1965, "Fyódor Dostoiévski", "disponivel");
+    livros.push(crimeCastigo);
 })
 
-function exibirLista(qtd = null, nome = null){
-    if (qtd != null){
-        tam = qtd;
-    }
-    else{
-        tam = livros.length;
-    }
+function exibirLista(qtd = null, nome = null) {
+    const tam = qtd !== null ? qtd : livros.length;
     const bookList = document.getElementById("book-list");
     bookList.innerHTML = "";
-    for(let i = 0; i < tam; i ++){
-        let item = livros[i];
-        if((nome = null) || (item.nome.toLowerCase().trim().includes(nome))){
+    const termo = nome ? nome.toLowerCase().trim() : null;
+
+    for (let i = 0; i < tam && i < livros.length; i++) {
+        const item = livros[i];
+        if (termo === null || item.titulo.toLowerCase().includes(termo)) {
             bookList.append(item.comoCard());
         }
+    }
+}
+function adicionarCarrinho(id) {
+    let item = livros.find(livro => livro.id == id);
+    if (item) {
+        carrinho.push(item);
+        alert("Livro adicionado ao carrinho!");
     }
 }

@@ -24,6 +24,7 @@
     </header>
 
     <main class="container section">
+        <form action="#" method="post" id="formLivro"></form>
         <a class="back-link" href="livros.html">← Voltar ao catálogo</a>
         <section class="detail-layout" id="book-details">
             <div class="book-cover detail-cover cover-purple">O Reino<br>Secreto</div>
@@ -37,12 +38,13 @@
                     <li><strong>Preço:</strong> R$ 49,90</li>
                     <li><strong>Disponibilidade:</strong> Em estoque</li>
                 </ul>
-                <button class="btn" type="button" id="btn-comprar">Adicionar ao carrinho</button>
+                
             </div>
         </section>
     </main>
 
     <footer class="site-footer">Livraria Página Aberta — Um mundo de histórias espera por você.</footer>
+    <script src="./script/app1.js"></script>
     <script>
         window.addEventListener("load", function (e) {
             const bookDetails = document.getElementById("book-details");
