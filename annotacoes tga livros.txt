@@ -5,3 +5,17 @@ o titulo mais o resto fica em: book-card-body
 
 
 detalhes::::;
+
+
+
+    const tam = qtd !== null ? qtd : livros.length;
+    const bookList = document.getElementById("book-list");
+    bookList.innerHTML = "";
+    const termo = nome ? nome.toLowerCase().trim() : null;
+
+    for (let i = 0; i < tam && i < livros.length; i++) {
+        const item = livros[i];
+        if (termo === null || item.titulo.toLowerCase().includes(termo)) {
+            bookList.append(item.comoCard());
+        }
+    }
