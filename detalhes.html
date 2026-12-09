@@ -1,35 +1,107 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Livraria Página Aberta | Detalhes do livro</title>
-    <link rel="stylesheet" href="./css/style.css">
-    <link rel="shortcut icon" href="./Favi Incon/magnifying-glass-tilted-left.24.png" type="image/x-icon">
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Página Aberta | Detalhes do livro</title>
+    <link href="style.css" rel="stylesheet" />
+    <meta
+        content="Detalhes do livro — Página Aberta, biblioteca digital em um desktop Windows retrô com atmosfera Frutiger Aero."
+        name="description" />
+    <meta content="Página Aberta | Detalhes do livro" property="og:title" />
+    <meta
+        content="Detalhes do livro — Página Aberta, biblioteca digital em um desktop Windows retrô com atmosfera Frutiger Aero."
+        property="og:description" />
+    <meta content="website" property="og:type" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <meta content="#0878CE" name="theme-color" />
 </head>
 
-<body>
-    <header class="site-header">
-        <div class="container nav">
-            <a class="brand" href="index.html"><span class="brand-mark">📖</span><span>Livraria<br>Página
-                    Aberta</span></a>
-            <nav class="nav-links">
-                <a href="index.html">Início</a>
-                <a class="active" href="livros.html">Livros</a><a href="index.html#sobre">Sobre</a>
-                <a class="catalog-link" href="livros.html">Ver catálogo</a>
-                <a href="./carrinho.html">Carrinho</a>
-            </nav>
-        </div>
-    </header>
+<body class="">
 
-    <main class="container section">
-        <a class="back-link" href="livros.html">← Voltar ao catálogo</a>
-        <section class="detail-layout" id="book-details"></section>
-    </main>
+<header class="site-header">
+<div class="container nav">
+<a class="brand" href="index.html"><span class="brand-mark"><i aria-hidden="true" class="px px-pc"></i></span><span class="brand-name">Página Aberta<small>BIBLIOTECA
+                        DIGITAL</small></span></a>
+<nav aria-label="Navegação principal" class="nav-links"><a href="index.html"><i aria-hidden="true" class="px px-sm px-pc"></i><span>Início</span></a><a href="livros.html"><i aria-hidden="true" class="px px-sm px-book"></i><span>Catálogo</span></a><a href="sobre.html"><i aria-hidden="true" class="px px-sm px-idea"></i><span>Sobre</span></a><a href="destaques.html"><i aria-hidden="true" class="px px-sm px-star"></i><span>Livros em destaque</span></a></nav>
+</div>
+</header>
+<main class="container page"><a class="back-link" href="livros.html">← Voltar ao catálogo</a>
+<div class="window detail-window">
+<div class="title-bar">
+<i aria-hidden="true" class="px px-sm px-search"></i>
+<span class="title-bar-text">BOOK_PREVIEW.exe — Detalhes</span>
+<div class="title-bar-controls">
 
-    <footer class="site-footer">Livraria Página Aberta — Um mundo de histórias espera por você.</footer>
-    <script src="./script/app1.js"></script>
+<a aria-label="Fechar e voltar ao catálogo" class="ctl-close" href="livros.html"></a>
+</div>
+</div>
+<div aria-hidden="true" class="menu-bar">
+<span>Arquivo</span><span>Editar</span><span>Exibir</span><span>Favoritos</span><span>Ajuda</span>
+</div>
+<div aria-hidden="true" class="tool-bar"><span><i class="px px-sm px-book"></i></span><span><i class="px px-sm px-search"></i></span><span><i class="px px-sm px-pc"></i></span><span><i class="px px-sm px-star"></i></span></div>
+<section class="detail-layout dynamic-detail" id="book-details"></section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="status-bar"><span>Visualizando detalhes do livro</span><span>C:\Página Aberta\Preview</span>
+</div>
+</div>
+</main>
+<footer class="site-footer">Página Aberta — Um mundo de histórias espera por você.</footer>
+
+<div class="taskbar"><a class="start-btn" href="index.html"><span aria-hidden="true" class="os-mark"></span>Iniciar</a>
+<nav aria-label="Janelas abertas" class="taskbar-tasks"><a class="task" href="index.html"><i aria-hidden="true" class="px px-sm px-pc"></i><span>Área de trabalho</span></a><a aria-current="page" class="task active" href="detalhes.html"><i aria-hidden="true" class="px px-sm px-book"></i><span>Detalhes do livro</span></a></nav>
+<div class="taskbar-tray"><i aria-hidden="true" class="px px-sm px-pc"></i><span>Pronto</span></div>
+</div>
+    <script src="app.js"></script>
     <script>
         window.addEventListener("load", function (e) {
             const bookDetails = document.getElementById("book-details");

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Página Aberta | Livros em destaque</title>
+    <link href="style.css" rel="stylesheet" />
+    <meta
+        content="Livros em destaque — Página Aberta, biblioteca digital em um desktop Windows retrô com atmosfera Frutiger Aero."
+        name="description" />
+    <meta content="Página Aberta | Livros em destaque" property="og:title" />
+    <meta
+        content="Livros em destaque — Página Aberta, biblioteca digital em um desktop Windows retrô com atmosfera Frutiger Aero."
+        property="og:description" />
+    <meta content="website" property="og:type" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <meta content="#0878CE" name="theme-color" />
+</head>
+
+<body class="">
+
+<header class="site-header">
+<div class="container nav">
+<a class="brand" href="index.html"><span class="brand-mark"><i aria-hidden="true" class="px px-pc"></i></span><span class="brand-name">Página Aberta<small>BIBLIOTECA
+                        DIGITAL</small></span></a>
+<nav aria-label="Navegação principal" class="nav-links"><a href="index.html"><i aria-hidden="true" class="px px-sm px-pc"></i><span>Início</span></a><a href="livros.html"><i aria-hidden="true" class="px px-sm px-book"></i><span>Catálogo</span></a><a href="sobre.html"><i aria-hidden="true" class="px px-sm px-idea"></i><span>Sobre</span></a><a aria-current="page" class="active" href="destaques.html"><i aria-hidden="true" class="px px-sm px-star"></i><span>Livros em
+                        destaque</span></a></nav>
+</div>
+</header>
+<main class="container page"><a class="back-link" href="index.html">← Voltar</a>
+<section class="window featured-window" id="destaques">
+<div class="title-bar">
+<i aria-hidden="true" class="px px-sm px-star"></i>
+<span class="title-bar-text">Livros em destaque</span>
+<div class="title-bar-controls">
+
+<a aria-label="Fechar e voltar ao início" class="ctl-close" href="index.html"></a>
+</div>
+</div>
+<div aria-hidden="true" class="menu-bar">
+<span>Arquivo</span><span>Editar</span><span>Exibir</span><span>Favoritos</span><span>Ajuda</span></div>
+<div class="window-body">
+<div class="featured-heading">
+<div><span class="system-label">COLEÇÃO / 03 ARQUIVOS</span>
+<h1>Livros em destaque</h1>
+</div><i aria-hidden="true" class="px px-xl px-star"></i>
+</div>
+<div class="book-grid featured-grid" id="book-list"></div>
+<p class="center"><a class="btn" href="livros.html">Explorar as seis categorias →</a></p>
+</div>
+<div class="status-bar"><span>3 livros em destaque</span><span>C:\Página Aberta\Destaques</span></div>
+</section>
+
+</main>
+<footer class="site-footer">Página Aberta — Um mundo de histórias espera por você.</footer>
+
+<div class="taskbar"><a class="start-btn" href="index.html"><span aria-hidden="true" class="os-mark"></span>Iniciar</a>
+<nav aria-label="Janelas abertas" class="taskbar-tasks"><a class="task" href="index.html"><i aria-hidden="true" class="px px-sm px-pc"></i><span>Área de trabalho</span></a><a aria-current="page" class="task active" href="destaques.html"><i aria-hidden="true" class="px px-sm px-book"></i><span>Livros em destaque</span></a></nav>
+<div class="taskbar-tray"><i aria-hidden="true" class="px px-sm px-pc"></i><span>Pronto</span></div>
+</div>
+    <script src="app.js"></script>
+    <script>
+        window.addEventListener("load", function (e) {
+            const bookList = document.getElementById("book-list");
+            for (let i = 0; i < livros.length; i++) {
+                if (livros[i].id == 25 || livros[i].id == 42 || livros[i].id == 3) {
+                    bookList.append(livros[i].comoCard());
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

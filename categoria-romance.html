@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Página Aberta | Romance (YA)</title>
+    <link href="style.css" rel="stylesheet" />
+    <meta
+        content="Romance (YA) — Página Aberta, biblioteca digital em um desktop Windows retrô com atmosfera Frutiger Aero."
+        name="description" />
+    <meta content="Página Aberta | Romance (YA)" property="og:title" />
+    <meta
+        content="Romance (YA) — Página Aberta, biblioteca digital em um desktop Windows retrô com atmosfera Frutiger Aero."
+        property="og:description" />
+    <meta content="website" property="og:type" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <meta content="#0878CE" name="theme-color" />
+</head>
+
+<body class="theme-romance">
+
+<header class="site-header">
+<div class="container nav">
+<a class="brand" href="index.html"><span class="brand-mark"><i aria-hidden="true" class="px px-pc"></i></span><span class="brand-name">Página Aberta<small>BIBLIOTECA
+                        DIGITAL</small></span></a>
+<nav aria-label="Navegação principal" class="nav-links"><a href="index.html"><i aria-hidden="true" class="px px-sm px-pc"></i><span>Início</span></a><a href="livros.html"><i aria-hidden="true" class="px px-sm px-book"></i><span>Catálogo</span></a><a href="sobre.html"><i aria-hidden="true" class="px px-sm px-idea"></i><span>Sobre</span></a><a href="destaques.html"><i aria-hidden="true" class="px px-sm px-star"></i><span>Livros em destaque</span></a></nav>
+</div>
+</header>
+<main class="container page">
+<section class="window category-window">
+<div class="title-bar">
+<i aria-hidden="true" class="px px-sm px-book"></i>
+<span class="title-bar-text">Romance (YA) — Explorador</span>
+<div class="title-bar-controls">
+
+<a aria-label="Fechar e voltar ao catálogo" class="ctl-close" href="livros.html"></a>
+</div>
+</div>
+<div aria-hidden="true" class="menu-bar">
+<span>Arquivo</span><span>Editar</span><span>Exibir</span><span>Favoritos</span><span>Ajuda</span></div>
+<div class="page-heading genre-romance"><span class="category-number">03</span>
+<div>
+<h1>Romance (YA)</h1>
+<p>C:\Página Aberta\Catálogo\Romance (YA)</p>
+</div>
+</div>
+<div class="address-bar"><a class="btn btn-small" href="livros.html">←
+                    Catálogo</a><span>Endereço</span><code>C:\Página Aberta\03</code><span>8 livros</span></div>
+<div class="category-content genre-romance">
+<aside aria-hidden="true" class="genre-panel"><span class="genre-file-label">ARQUIVO 03 / ✉</span>
+<div class="love-letter"><span class="letter-stamp">YA</span><span class="letter-lines"></span><strong>Querida leitora...</strong></div>
+<div class="photo-corner"></div>
+</aside>
+<section aria-label="Livros de Romance (YA)" class="slot-grid" id="book-list"></section>
+</div>
+<div class="status-bar"><span>8 livros cadastrados</span><span>Romance (YA)</span></div>
+</section>
+</main>
+<footer class="site-footer">Página Aberta — Um mundo de histórias espera por você.</footer>
+
+<div class="taskbar"><a class="start-btn" href="index.html"><span aria-hidden="true" class="os-mark"></span>Iniciar</a>
+<nav aria-label="Janelas abertas" class="taskbar-tasks"><a class="task" href="index.html"><i aria-hidden="true" class="px px-sm px-pc"></i><span>Área de trabalho</span></a><a aria-current="page" class="task active" href="categoria-romance.html"><i aria-hidden="true" class="px px-sm px-book"></i><span>Romance (YA)</span></a></nav>
+<div class="taskbar-tray"><i aria-hidden="true" class="px px-sm px-pc"></i><span>Pronto</span></div>
+</div>
+    <script src="app.js"></script>
+    <script>
+        window.addEventListener("load", function (e) {
+            const bookList = document.getElementById("book-list");
+            for (let i = 0; i < livros.length; i++) {
+                if (livros[i].genero == "Romance (YA)") {
+                    bookList.append(livros[i].comoCard());
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

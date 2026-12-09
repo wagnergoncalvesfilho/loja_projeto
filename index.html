@@ -1,79 +1,80 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Livraria Página Aberta | Início</title>
-    <link rel="stylesheet" href="./css/style.css">
-    <link rel="shortcut icon" href="./Favi Incon/inconBook.24.png" type="image/x-icon">
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Página Aberta | Início</title>
+    <link href="style.css" rel="stylesheet" />
+    <meta content="Início — Página Aberta, biblioteca digital em um desktop Windows retrô com atmosfera Frutiger Aero."
+        name="description" />
+    <meta content="Página Aberta | Início" property="og:title" />
+    <meta content="Início — Página Aberta, biblioteca digital em um desktop Windows retrô com atmosfera Frutiger Aero."
+        property="og:description" />
+    <meta content="website" property="og:type" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <meta content="#0878CE" name="theme-color" />
 </head>
 
-<body>
-    <header class="site-header">
-        <div class="container nav">
-            <a class="brand" href="index.html"><span class="brand-mark">📖</span><span>Livraria<br>Página
-                    Aberta</span></a>
-            <nav class="nav-links">
-                <a class="active" href="index.html">Início</a>
-                <a href="livros.html">Livros</a>
-                <a class="catalog-link" href="livros.html">Ver catálogo</a>
-                <a href="./carrinho.html">Carrinho</a>
-            </nav>
-        </div>
-    </header>
+<body class="">
 
-    <main>
-        <section class="container hero">
-            <div class="hero-copy">
-                <span class="eyebrow">Encontre sua próxima leitura</span>
-                <h1>Histórias que aproximam você de novos mundos</h1>
-                <p>Explore nosso catálogo e descubra livros incríveis!</p>
-                <a class="btn" href="livros.html">Conheça nossos livros →</a>
-            </div>
-            <div class="hero-image" aria-label="Ilustração de livros" role="img">📚</div>
-        </section>
+<header class="site-header">
+<div class="container nav">
+<a class="brand" href="index.html"><span class="brand-mark"><i aria-hidden="true" class="px px-pc"></i></span><span class="brand-name">Página Aberta<small>BIBLIOTECA
+                        DIGITAL</small></span></a>
+<nav aria-label="Navegação principal" class="nav-links"><a aria-current="page" class="active" href="index.html"><i aria-hidden="true" class="px px-sm px-pc"></i><span>Início</span></a><a href="livros.html"><i aria-hidden="true" class="px px-sm px-book"></i><span>Catálogo</span></a><a href="sobre.html"><i aria-hidden="true" class="px px-sm px-idea"></i><span>Sobre</span></a><a href="destaques.html"><i aria-hidden="true" class="px px-sm px-star"></i><span>Livros em
+                        destaque</span></a></nav>
+</div>
+</header>
+<main class="container desktop">
+<nav aria-label="Atalhos da área de trabalho" class="desktop-icons"><a aria-current="page" class="desk-icon" href="index.html"><span class="folder folder-index"><i aria-hidden="true" class="px px-lg px-pc"></i></span><span class="desk-label">Início</span></a><a class="desk-icon" href="livros.html"><span class="folder folder-livros"><i aria-hidden="true" class="px px-lg px-book"></i></span><span class="desk-label">Catálogo</span></a><a class="desk-icon" href="sobre.html"><span class="folder folder-sobre"><i aria-hidden="true" class="px px-lg px-idea"></i></span><span class="desk-label">Sobre</span></a><a class="desk-icon" href="destaques.html"><span class="folder folder-destaques"><i aria-hidden="true" class="px px-lg px-star"></i></span><span class="desk-label">Livros em destaque</span></a></nav>
+<div class="desktop-windows">
+<section class="window welcome-window" id="welcome">
+<div class="title-bar">
+<i aria-hidden="true" class="px px-sm px-pc"></i>
+<span class="title-bar-text">Página Aberta — Área de trabalho</span>
+<div class="title-bar-controls">
 
-        <section class="container section" id="sobre">
-            <h2 class="section-title">Por que escolher nossa livraria?</h2>
-            <div class="benefits">
-                <article class="benefit">
-                    <div class="benefit-icon">📚</div>
-                    <h3>Boas histórias</h3>
-                    <p>Livros para diferentes gostos.</p>
-                </article>
-                <article class="benefit">
-                    <div class="benefit-icon">🔎</div>
-                    <h3>Fácil de encontrar</h3>
-                    <p>Pesquise títulos no catálogo.</p>
-                </article>
-                <article class="benefit">
-                    <div class="benefit-icon">💡</div>
-                    <h3>Novas descobertas</h3>
-                    <p>Encontre sua próxima leitura.</p>
-                </article>
-                <article class="benefit">
-                    <div class="benefit-icon">❤️</div>
-                    <h3>Amor pela leitura</h3>
-                    <p>Um espaço para leitores.</p>
-                </article>
-            </div>
-        </section>
+<a aria-label="Fechar e permanecer no início" class="ctl-close" href="index.html"></a>
+</div>
+</div>
+<div aria-hidden="true" class="menu-bar">
+<span>Arquivo</span><span>Editar</span><span>Exibir</span><span>Favoritos</span><span>Ajuda</span>
+</div>
+<div class="aero-welcome">
+<div aria-hidden="true" class="cloud cloud-one"></div>
+<div aria-hidden="true" class="cloud cloud-two"></div>
 
-        <section class="container section">
-            <h2 class="section-title">Livros em destaque</h2>
-            <div class="book-grid" id="book-list"></div>
-            <p class="center"><a class="btn" href="livros.html">Ver todos os livros →</a></p>
-        </section>
-    </main>
 
-    <footer class="site-footer">Livraria Página Aberta — Um mundo de histórias espera por você.</footer>
-    <script src="./script/app1.js"></script>
-    <script>
-        window.addEventListener("load", function (e) {
-            exibirLista(1, null);
-        });
-    </script>
+<div class="welcome-copy"><span class="system-label">PÁGINA ABERTA / BIBLIOTECA DIGITAL</span>
+<h1>Histórias que abrem<br/>novos mundos.</h1>
+<p>Um mundo de histórias espera por você.</p>
+<div class="welcome-actions"><a class="btn" href="livros.html">Abrir catálogo</a><a class="btn" href="destaques.html">Ver destaques</a></div>
+<div class="system-line"><span aria-hidden="true" class="os-mark"></span><span>Escolha uma das
+                                quatro pastas para começar.</span></div>
+</div>
+<div aria-hidden="true" class="welcome-screen">
+<div class="screen-glow"></div><i class="px px-xl px-book"></i><strong>PÁGINA<br/>ABERTA</strong><span>LEITURA.EXE</span>
+</div>
+</div>
+<div class="status-bar"><span>Pronto. Bem-vindo(a), leitor(a)!</span><span>C:\Página Aberta</span></div>
+</section>
+<div class="desktop-notes">
+<a class="aero-note" href="livros.html"><i aria-hidden="true" class="px px-book"></i><span><strong>6
+                            coleções</strong><small>Explore as pastas do catálogo.</small></span></a>
+<a class="aero-note" href="destaques.html"><i aria-hidden="true" class="px px-star"></i><span><strong>3
+                            destaques</strong><small>Abra a estante em destaque.</small></span></a>
+</div>
+</div>
+</main>
+<footer class="site-footer">Página Aberta — Um mundo de histórias espera por você.</footer>
+
+<div class="taskbar"><a class="start-btn" href="index.html"><span aria-hidden="true" class="os-mark"></span>Iniciar</a>
+<nav aria-label="Janelas abertas" class="taskbar-tasks"><a class="task" href="index.html"><i aria-hidden="true" class="px px-sm px-pc"></i><span>Área de trabalho</span></a></nav>
+<div class="taskbar-tray"><i aria-hidden="true" class="px px-sm px-pc"></i><span>Pronto</span></div>
+</div>
+    <script src="app.js"></script>
 </body>
 
 </html>
